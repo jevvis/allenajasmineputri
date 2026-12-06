@@ -62,3 +62,4 @@ Logo UHT dipotong dari sertifikat PRODAMMABA untuk kartu Pendidikan.
 - Pramuniaga dan Admin tetap tanpa foto; Pendidikan tetap tanpa foto.
 - Foto profil final dari user (`Untitled ... (14).png`, latar transparan, blazer UHT, setengah badan bersedekap): hanya dipotong dan diperkecil.
   Foto sebelumnya dinilai klien "tidak mirip" dan diganti.
+- Foto profil diganti lagi atas permintaan user: `prooo.png` (latar transparan, blazer UHT, setengah badan bersedekap); hanya dipotong dan diperkecil.
