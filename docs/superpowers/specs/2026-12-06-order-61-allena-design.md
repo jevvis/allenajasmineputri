@@ -42,3 +42,16 @@ keterangan foto, seluruh terjemahan Inggris. Posisi "Staff Finance" berasal dari
 ## Data pribadi yang diburamkan pada gambar
 Nomor surat (beasiswa PT KAI), nomor sertifikat (Winner PKLB 2025), nomor registrasi, nomor sertifikat, NIM, dan NIP rektor (sertifikat PRODAMMABA 2026).
 Logo UHT dipotong dari sertifikat PRODAMMABA untuk kartu Pendidikan.
+
+## Revisi 2026-12-06 (jawaban konfirmasi klien)
+- Posisi "Staff Finance": disetujui (boleh dibuat umum).
+- Pendidikan tetap tanpa foto (klien masih undergraduate).
+- Judul jabatan PRODAMMABA 2026 mengikuti sertifikat: **Wakil Kepala Sie Acara**.
+- Ditambahkan atas izin klien: Moderator Seminar Senaskarta Vol. III (4 Juni 2026; tema dari poster) di kartu BEM 2025-2026, dan Brand Ambassador UHT
+  (Penerimaan Mahasiswa Baru 2026/2027, dari poster) sebagai prestasi nomor 3. Total prestasi dan beasiswa menjadi 5.
+- Beasiswa YAYASAN NALA: surat dan foto hilang, tetap tampil tanpa dokumen.
+- Pemberi beasiswa KAI ditulis "PT Kereta Api Indonesia (Persero)".
+- IPK ditulis dengan skala (3.95 / 4.00). Wajah orang lain dan ID card pada foto boleh tampil. Tombol Unduh CV tetap ada.
+- Foto latar biru kiriman klien (pas foto) tidak dipakai.
+  Hero tetap potongan poster; klien masih akan mengirim foto setengah badan.
+- Foto profil final dari user (`Profil.png`, latar transparan, blazer): hanya dipotong dan diperkecil, dipakai untuk hero, avatar, dan PDF.

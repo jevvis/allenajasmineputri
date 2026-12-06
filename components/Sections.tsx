@@ -418,7 +418,7 @@ export function AboutSection() {
                 <div className="flex flex-wrap gap-x-8 gap-y-4">
                   <div>
                     <p className="text-[10px] tracking-widest text-[var(--muted)] uppercase mb-1 font-semibold">{t('about.ipk')}</p>
-                    <p className="text-sm font-bold">3.95</p>
+                    <p className="text-sm font-bold">3.95/4.00</p>
                   </div>
                   <div>
                     <p className="text-[10px] tracking-widest text-[var(--muted)] uppercase mb-1 font-semibold">{t('about.toefl')}</p>
@@ -593,7 +593,7 @@ export function AboutSection() {
           <div className="group p-5 sm:p-6 rounded-3xl bg-[var(--card-bg)]/40 hover:bg-[var(--card-bg)] border border-[var(--card-border)]/50 hover:border-blue-500/40 hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex flex-col justify-between cursor-pointer">
             <div>
               <div className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[var(--foreground)] mb-2 font-sans group-hover:text-blue-500 transition-colors duration-300">
-                <AnimatedCounter end={4} decimals={0} suffix="" duration={1800} />
+                <AnimatedCounter end={5} decimals={0} suffix="" duration={1800} />
               </div>
               <span className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[var(--muted)] group-hover:text-[var(--foreground)] transition-colors block">
                 {t('metric.toefl')}
@@ -700,7 +700,7 @@ export function EducationSection() {
                 </div>
                 <div className="relative">
                   <p className="text-[10px] uppercase tracking-[0.25em] font-semibold text-white/70 mb-2">{t('about.ipk')}</p>
-                  <p className="text-7xl sm:text-8xl font-black tracking-tight leading-none">{edu.gpa}</p>
+                  <p className="text-7xl sm:text-8xl font-black tracking-tight leading-none">{edu.gpa.split(' / ')[0]}<span className="text-2xl sm:text-3xl font-bold text-white/70"> / {edu.gpa.split(' / ')[1]}</span></p>
                   <p className="mt-4 text-sm font-semibold text-white/85">{t('about.toefl')} 7</p>
                 </div>
                 <p className="relative text-base sm:text-lg font-bold leading-snug">{edu.program}</p>
@@ -715,7 +715,7 @@ export function EducationSection() {
 
 export function PrestasiSection() {
   const { t } = useLanguage()
-  const items = [1, 2, 3, 4].map((n) => ({
+  const items = [1, 2, 3, 4, 5].map((n) => ({
     n,
     badge: t(`achv.${n}.badge`),
     title: t(`achv.${n}.title`),
@@ -769,15 +769,17 @@ export function PrestasiSection() {
 
           {/* Prestasi dan beasiswa lain */}
           <div className="lg:col-span-5 flex flex-col gap-4">
-            <article className="bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--muted)] rounded-3xl p-5 transition-all duration-300 shadow-sm flex gap-4 items-center">
-              <img src="/galeri/prestasi-2.jpg" alt={items[1].title} className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover object-top shrink-0 border border-[var(--card-border)]" />
-              <div className="min-w-0">
-                <span className="text-[10px] tracking-[0.25em] uppercase text-blue-500 font-semibold">{items[1].badge} · {items[1].period}</span>
-                <h3 className="text-lg font-bold leading-snug mt-1">{items[1].title}</h3>
-                <p className="text-xs text-[var(--muted)] font-semibold mt-1">{items[1].inst}</p>
-              </div>
-            </article>
-            {[items[2], items[3]].map((it) => (
+            {[items[1], items[2]].map((it) => (
+              <article key={it.n} className="bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--muted)] rounded-3xl p-5 transition-all duration-300 shadow-sm flex gap-4 items-center">
+                <img src={`/galeri/prestasi-${it.n}.jpg`} alt={it.title} className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover object-top shrink-0 border border-[var(--card-border)]" />
+                <div className="min-w-0">
+                  <span className="text-[10px] tracking-[0.25em] uppercase text-emerald-500 font-semibold">{it.badge} · {it.period}</span>
+                  <h3 className="text-lg font-bold leading-snug mt-1">{it.title}</h3>
+                  <p className="text-xs text-[var(--muted)] font-semibold mt-1">{it.inst}</p>
+                </div>
+              </article>
+            ))}
+            {[items[3], items[4]].map((it) => (
               <article key={it.n} className="bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--muted)] rounded-3xl p-5 transition-all duration-300 shadow-sm flex gap-4 items-center">
                 <div className="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/25 text-blue-500 flex items-center justify-center shrink-0">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">

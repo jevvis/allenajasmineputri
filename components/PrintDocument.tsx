@@ -131,7 +131,7 @@ export default function PrintDocument() {
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '5mm' }}>
-              {[['ipk', '3.95'], ['medal', '2'], ['org', '4'], ['toefl', '4']].map(([k, v]) => (
+              {[['ipk', '3.95'], ['medal', '2'], ['org', '4'], ['toefl', '5']].map(([k, v]) => (
                 <div key={k} style={{ background: INK, color: '#fff', borderRadius: '5mm', padding: '5mm 6mm' }}>
                   <p style={{ fontFamily: OSW, fontSize: '40pt', fontWeight: 700, lineHeight: 1, color: EMB }}>{v}</p>
                   <p style={{ fontSize: 7.6, letterSpacing: '0.14em', fontWeight: 800, marginTop: 6 }}>{t(`metric.${k}`)}</p>
@@ -170,7 +170,7 @@ export default function PrintDocument() {
           <div style={{ position: 'absolute', left: '14mm', right: '12mm', bottom: '17mm' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '5mm' }}>
               <div style={{ width: '29mm', height: '29mm', borderRadius: '50%', background: EM, color: INK, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', flex: 'none', transform: 'rotate(-8deg)' }}>
-                <span style={{ fontFamily: OSW, fontWeight: 700, fontSize: '22pt', lineHeight: 1 }}>{t('education.1.gpa')}</span>
+                <span style={{ fontFamily: OSW, fontWeight: 700, fontSize: '22pt', lineHeight: 1 }}>{t('education.1.gpa').split(' / ')[0]}</span>
                 <span style={{ fontSize: 6, letterSpacing: '0.14em', fontWeight: 800, marginTop: 2 }}>{t('about.ipk').toUpperCase()}</span>
               </div>
               <div>
@@ -247,10 +247,10 @@ export default function PrintDocument() {
               {i === 2 ? (
                 <div style={{ position: 'relative', marginBottom: '6mm' }}>
                   <div style={{ position: 'absolute', left: '3mm', top: '3mm', right: '-3mm', bottom: '-3mm', background: EM, borderRadius: '5mm', opacity: 0.9 }} />
-                  <Photo src="/galeri/work-2-1.jpg" h="62mm" pos="center 35%" style={{ position: 'relative', borderRadius: '5mm' }} />
+                  <Photo src="/galeri/work-2-pdf.jpg" h="78mm" style={{ position: 'relative', borderRadius: '5mm' }} />
                 </div>
               ) : (
-                <div style={{ height: '62mm', marginBottom: '6mm', borderRadius: '5mm', border: `1px solid rgba(110,231,183,.4)`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <div style={{ height: '78mm', marginBottom: '6mm', borderRadius: '5mm', border: `1px solid rgba(110,231,183,.4)`, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Outline size="64pt" color={EMB}>{String(i).padStart(2, '0')}</Outline>
                 </div>
               )}
@@ -314,9 +314,9 @@ export default function PrintDocument() {
           <div>
             <Label>{t('achv.label')}</Label>
             <h2 style={{ fontFamily: OSW, fontSize: '28pt', fontWeight: 700, lineHeight: 1.02, textTransform: 'uppercase', marginTop: 3 }}>{t('achv.title')}</h2>
-            <div style={{ marginTop: '8mm', display: 'grid', gap: '6mm' }}>
-              {[1, 2, 3, 4].map((n) => (
-                <div key={n} style={{ display: 'grid', gridTemplateColumns: '20mm 1fr', gap: '5mm', alignItems: 'center', paddingBottom: '5mm', borderBottom: n < 4 ? `1px solid rgba(0,0,0,.18)` : 'none' }}>
+            <div style={{ marginTop: '7mm', display: 'grid', gap: '4.5mm' }}>
+              {[1, 2, 3, 4, 5].map((n) => (
+                <div key={n} style={{ display: 'grid', gridTemplateColumns: '20mm 1fr', gap: '5mm', alignItems: 'center', paddingBottom: '4mm', borderBottom: n < 5 ? `1px solid rgba(0,0,0,.18)` : 'none' }}>
                   <Outline size="34pt" color={EM}>{String(n).padStart(2, '0')}</Outline>
                   <div>
                     <p style={{ fontSize: 7.2, letterSpacing: '0.22em', fontWeight: 800, color: G }}>{t(`achv.${n}.badge`)} · {t(`achv.${n}.period`)}</p>

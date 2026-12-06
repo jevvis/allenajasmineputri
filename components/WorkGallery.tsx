@@ -322,7 +322,7 @@ function Gallery({ prefix, sectionId, imageSets, showCta, ratios = [] }: { prefi
 
 const WORK_COUNTS = [2, 1, 0, 0] // magang KAI 2 foto, KAI Services 1 foto; dua pengalaman lain tanpa foto
 const WORK_RATIOS: ('video' | 'wide' | 'portrait')[] = ['wide', 'portrait']
-const ORG_COUNTS = [4, 4]
+const ORG_COUNTS = [5, 4]
 
 export default function WorkGallery() {
   return <Gallery prefix="work" sectionId="work" showCta={false} ratios={WORK_RATIOS} imageSets={WORK_COUNTS.map((count, i) => Array.from({ length: count }, (_, m) => `/galeri/work-${i + 1}-${m + 1}.jpg`))} />
