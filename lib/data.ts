@@ -2,7 +2,7 @@ export const siteData = {
   name: 'Allena Jasmine Putri Huda',
   firstName: 'ALLENA',
   initials: 'A',
-  title: 'Staff Finance',
+  title: 'Mahasiswa Administrasi Publik',
   email: 'allenajasmine06@gmail.com',
   phone: '+62 812-3146-3565',
   whatsapp: '6281231463565',

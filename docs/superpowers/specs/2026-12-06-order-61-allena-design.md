@@ -55,3 +55,10 @@ Logo UHT dipotong dari sertifikat PRODAMMABA untuk kartu Pendidikan.
 - Foto latar biru kiriman klien (pas foto) tidak dipakai.
   Hero tetap potongan poster; klien masih akan mengirim foto setengah badan.
 - Foto profil final dari user (`Profil.png`, latar transparan, blazer): hanya dipotong dan diperkecil, dipakai untuk hero, avatar, dan PDF.
+
+## Revisi 2026-12-06 (kedua)
+- Label "Staff Finance" diganti atas pilihan klien: **Mahasiswa Administrasi Publik** dengan baris bawah "Administrasi, Data & Keuangan"
+  (kartu hero, sampul PDF, animasi pembuka "ADMINISTRASI PUBLIK", kalimat Kontak, metadata, tab browser). Klien masih undergraduate.
+- Pramuniaga dan Admin tetap tanpa foto; Pendidikan tetap tanpa foto.
+- Foto profil final dari user (`Untitled ... (14).png`, latar transparan, blazer UHT, setengah badan bersedekap): hanya dipotong dan diperkecil.
+  Foto sebelumnya dinilai klien "tidak mirip" dan diganti.

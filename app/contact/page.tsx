@@ -3,7 +3,7 @@ import Contact from '@/components/Contact'
 
 export const metadata = {
   title: 'Kontak | Allena Jasmine Putri Huda',
-  description: 'Hubungi Allena Jasmine Putri Huda — Staff Finance',
+  description: 'Hubungi Allena Jasmine Putri Huda — Mahasiswa Administrasi Publik',
 }
 
 export default function ContactPage() {

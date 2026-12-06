@@ -73,7 +73,7 @@ export default function Intro() {
           <path className="intro-cap-mid" d="M80 6v68" pathLength="100" />
         </svg>
         <p className="intro-name">Allena Jasmine Putri Huda</p>
-        <p className="intro-role">STAFF FINANCE</p>
+        <p className="intro-role">ADMINISTRASI PUBLIK</p>
       </div>
 
       <p className="intro-skip">{lang === 'en' ? 'Click to skip' : 'Klik untuk melewati'}</p>

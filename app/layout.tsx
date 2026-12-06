@@ -16,12 +16,12 @@ const oswald = Oswald({
 
 
 export const metadata: Metadata = {
-  title: 'Allena Jasmine Putri Huda | Portofolio Staff Finance',
+  title: 'Allena Jasmine Putri Huda | Portofolio Mahasiswa Administrasi Publik',
   description: 'Mahasiswa S1 Administrasi Publik Universitas Hang Tuah dengan pengalaman administrasi, pengelolaan data, keuangan, dan pelayanan operasional.',
-  keywords: ['Allena Jasmine Putri Huda', 'Staff Finance', 'Administrasi Publik', 'Universitas Hang Tuah', 'Pengelolaan Data', 'Rekonsiliasi Data Keuangan'],
+  keywords: ['Allena Jasmine Putri Huda', 'Mahasiswa Administrasi Publik', 'Administrasi dan Keuangan', 'Universitas Hang Tuah', 'Pengelolaan Data', 'Rekonsiliasi Data Keuangan'],
   openGraph: {
-    title: 'Allena Jasmine Putri Huda | Portofolio Staff Finance',
-    description: 'Staff Finance | Administrasi, pengelolaan data, dan koordinasi yang teliti dan terstruktur',
+    title: 'Allena Jasmine Putri Huda | Portofolio Mahasiswa Administrasi Publik',
+    description: 'Mahasiswa Administrasi Publik | Administrasi, data, dan keuangan yang teliti dan terstruktur',
     type: 'website',
   },
 }
