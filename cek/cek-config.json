@@ -1,0 +1,26 @@
+{
+  "banned": [
+    "apoteker",
+    "farmasi",
+    "\\bners\\b",
+    "perawat",
+    "example\\.com",
+    "reallygreatsite",
+    "hrdworking",
+    "buat-pdf",
+    "print\\.json",
+    "ResearchSection"
+  ],
+  "must": [
+    "Allena Jasmine Putri Huda",
+    "allenajasmine06@gmail.com",
+    "linkedin.com/in/allenajasmineph",
+    "Universitas Hang Tuah",
+    "Kereta Api Indonesia",
+    "3.95",
+    "Putri Kampus Laut Biru",
+    "Nose Cup",
+    "PRODAMMABA",
+    "Surabaya"
+  ]
+}
